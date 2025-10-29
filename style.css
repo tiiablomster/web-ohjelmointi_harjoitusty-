@@ -1,0 +1,73 @@
+header{
+    background: #7fff90; 
+    height: 60px; align-content: space-evenly;
+    margin: 10px;
+}
+.container{
+    display: flex;
+}
+a{
+    font-family: Verdana, Geneva, Tahoma, sans-serif; color: black;
+    font-size: 1em; font-weight: bold;
+    margin-left: 25px;
+    text-decoration: none;
+}
+.footer{
+    height: 60px;
+    margin: 10px; 
+    display: flex; 
+    background:#c4fccc;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    justify-content: center; align-items: center;
+}
+#cont{
+    display: flex;
+}
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif; font-size: 1.5em;
+    margin-left: 30px;
+}
+p{
+    font-size: 1em; font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 20px;
+}
+#one{
+    width: 60%; margin: 20px;
+}
+#kissa, #koira, #kettu, #hevonen{
+    max-width: 220px;
+    margin-left: 20px; margin-right: 20px;
+    
+}
+#p1, #p2, #p3, #p4{
+    max-width: 220px;
+}
+
+#contain, #con {
+    display: flex; justify-content: center;
+}
+
+button{
+    margin-bottom: 20px;
+}
+
+#kettukuva {
+    max-width: 300px;
+}
+
+
+@media only screen and (max-width: 1000px){
+    #contain{display:block;}
+}
+
+@media only screen and (max-width: 700px){
+    .container{display: block;}
+    a{font-size: 0.75em;}
+    #cont{display: block;}
+    h1{font-size: 1em;}
+    p{font-size: 0.75em;}
+    #contain{display: block;}
+   
+}
+
+

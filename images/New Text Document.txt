@@ -1,0 +1,9 @@
+img1 https://pixabay.com/photos/pets-cute-cat-dog-3715734/
+
+koira https://pixabay.com/photos/puppy-dog-pet-collar-dog-collar-1903313/
+
+kissa https://pixabay.com/photos/kitten-white-cat-cute-domestic-1285341/
+
+kettu https://pixabay.com/photos/mammals-fox-wildlife-natural-wild-3218028/
+
+hevonen https://pixabay.com/photos/horse-stallion-equine-equestrian-5836459/
